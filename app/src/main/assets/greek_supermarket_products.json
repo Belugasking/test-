@@ -1,0 +1,602 @@
+[
+  {
+    "id": "prod_01",
+    "nameEl": "Κοτόπουλο φιλέτο στήθος",
+    "nameEn": "Chicken breast fillet",
+    "categoryEl": "Κρέας & Ψάρι",
+    "categoryEn": "Meat & Fish",
+    "packageSize": "500g",
+    "priceEur": 4.80,
+    "dietTags": ["high_protein", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_02",
+    "nameEl": "Κοτόπουλο μπούτι φιλέτο",
+    "nameEn": "Boneless chicken thighs",
+    "categoryEl": "Κρέας & Ψάρι",
+    "categoryEn": "Meat & Fish",
+    "packageSize": "600g",
+    "priceEur": 4.20,
+    "dietTags": ["high_protein", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_03",
+    "nameEl": "Κιμάς μοσχαρίσιος",
+    "nameEn": "Ground beef",
+    "categoryEl": "Κρέας & Ψάρι",
+    "categoryEn": "Meat & Fish",
+    "packageSize": "500g",
+    "priceEur": 5.60,
+    "dietTags": ["high_protein", "gluten_free"]
+  },
+  {
+    "id": "prod_04",
+    "nameEl": "Χοιρινές μπριζόλες λαιμού",
+    "nameEn": "Pork neck chops",
+    "categoryEl": "Κρέας & Ψάρι",
+    "categoryEn": "Meat & Fish",
+    "packageSize": "600g",
+    "priceEur": 4.50,
+    "dietTags": ["high_protein", "gluten_free"]
+  },
+  {
+    "id": "prod_05",
+    "nameEl": "Φιλέτο τσιπούρας κατεψυγμένο",
+    "nameEn": "Frozen sea bream fillets",
+    "categoryEl": "Κρέας & Ψάρι",
+    "categoryEn": "Meat & Fish",
+    "packageSize": "400g",
+    "priceEur": 5.90,
+    "dietTags": ["high_protein", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_06",
+    "nameEl": "Γαύρος φρέσκος καθαρισμένος",
+    "nameEn": "Fresh cleaned anchovies",
+    "categoryEl": "Κρέας & Ψάρι",
+    "categoryEn": "Meat & Fish",
+    "packageSize": "500g",
+    "priceEur": 3.90,
+    "dietTags": ["high_protein", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_07",
+    "nameEl": "Τόνος σε νερό (2άδα)",
+    "nameEn": "Canned tuna in water (2-pack)",
+    "categoryEl": "Κρέας & Ψάρι",
+    "categoryEn": "Meat & Fish",
+    "packageSize": "2x160g",
+    "priceEur": 3.40,
+    "dietTags": ["high_protein", "gluten_free", "quick", "mediterranean"]
+  },
+  {
+    "id": "prod_08",
+    "nameEl": "Γαλοπούλα καπνιστή φέτες",
+    "nameEn": "Smoked turkey slices",
+    "categoryEl": "Κρέας & Ψάρι",
+    "categoryEn": "Meat & Fish",
+    "packageSize": "200g",
+    "priceEur": 2.60,
+    "dietTags": ["high_protein", "gluten_free", "quick"]
+  },
+  {
+    "id": "prod_09",
+    "nameEl": "Φέτα ΠΟΠ δοχείο",
+    "nameEn": "Feta PDO cheese",
+    "categoryEl": "Γαλακτοκομικά & Αυγά",
+    "categoryEn": "Dairy & Eggs",
+    "packageSize": "400g",
+    "priceEur": 4.95,
+    "dietTags": ["vegetarian", "high_protein", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_10",
+    "nameEl": "Γιαούρτι στραγγιστό 2% (3άδα)",
+    "nameEn": "Greek strained yogurt 2% (3-pack)",
+    "categoryEl": "Γαλακτοκομικά & Αυγά",
+    "categoryEn": "Dairy & Eggs",
+    "packageSize": "3x200g",
+    "priceEur": 2.95,
+    "dietTags": ["vegetarian", "high_protein", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_11",
+    "nameEl": "Γιαούρτι στραγγιστό πλήρες",
+    "nameEn": "Full-fat strained yogurt tub",
+    "categoryEl": "Γαλακτομικά & Αυγά",
+    "categoryEn": "Dairy & Eggs",
+    "packageSize": "1kg",
+    "priceEur": 3.60,
+    "dietTags": ["vegetarian", "high_protein", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_12",
+    "nameEl": "Γάλα φρέσκο 1.5%",
+    "nameEn": "Fresh semi-skimmed milk",
+    "categoryEl": "Γαλακτοκομικά & Αυγά",
+    "categoryEn": "Dairy & Eggs",
+    "packageSize": "1L",
+    "priceEur": 1.55,
+    "dietTags": ["vegetarian", "gluten_free", "quick"]
+  },
+  {
+    "id": "prod_13",
+    "nameEl": "Γάλα αμυγδάλου χωρίς ζάχαρη",
+    "nameEn": "Unsweetened almond milk",
+    "categoryEl": "Γαλακτοκομικά & Αυγά",
+    "categoryEn": "Dairy & Eggs",
+    "packageSize": "1L",
+    "priceEur": 2.40,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "quick"]
+  },
+  {
+    "id": "prod_14",
+    "nameEl": "Αυγά ελευθέρας βοσκής",
+    "nameEn": "Free-range eggs",
+    "categoryEl": "Γαλακτοκομικά & Αυγά",
+    "categoryEn": "Dairy & Eggs",
+    "packageSize": "10 τεμ.",
+    "priceEur": 3.30,
+    "dietTags": ["vegetarian", "high_protein", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_15",
+    "nameEl": "Γραβιέρα Κρήτης ΠΟΠ",
+    "nameEn": "Cretan Graviera cheese",
+    "categoryEl": "Γαλακτοκομικά & Αυγά",
+    "categoryEn": "Dairy & Eggs",
+    "packageSize": "250g",
+    "priceEur": 4.40,
+    "dietTags": ["vegetarian", "high_protein", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_16",
+    "nameEl": "Ανθότυρος φρέσκος",
+    "nameEn": "Fresh Anthotyros cheese",
+    "categoryEl": "Γαλακτοκομικά & Αυγά",
+    "categoryEn": "Dairy & Eggs",
+    "packageSize": "250g",
+    "priceEur": 2.30,
+    "dietTags": ["vegetarian", "high_protein", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_17",
+    "nameEl": "Τυρί γκούντα φέτες",
+    "nameEn": "Sliced Gouda cheese",
+    "categoryEl": "Γαλακτοκομικά & Αυγά",
+    "categoryEn": "Dairy & Eggs",
+    "packageSize": "200g",
+    "priceEur": 2.15,
+    "dietTags": ["vegetarian", "gluten_free", "quick"]
+  },
+  {
+    "id": "prod_18",
+    "nameEl": "Ντομάτες ώριμες",
+    "nameEn": "Ripe tomatoes",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "1kg",
+    "priceEur": 2.10,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_19",
+    "nameEl": "Αγγούρια",
+    "nameEn": "Cucumbers",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "2 τεμ. (500g)",
+    "priceEur": 1.30,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_20",
+    "nameEl": "Πατάτες Νάξου",
+    "nameEn": "Potatoes",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "2kg",
+    "priceEur": 2.40,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_21",
+    "nameEl": "Κρεμμύδια ξερά",
+    "nameEn": "Yellow onions",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "1kg",
+    "priceEur": 1.10,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_22",
+    "nameEl": "Σκόρδο",
+    "nameEn": "Garlic bulbs",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "200g (3 τεμ.)",
+    "priceEur": 1.20,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_23",
+    "nameEl": "Κολοκυθάκια",
+    "nameEn": "Zucchini",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "1kg",
+    "priceEur": 1.90,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_24",
+    "nameEl": "Μελιτζάνες φλάσκες",
+    "nameEn": "Eggplants",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "1kg",
+    "priceEur": 2.20,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_25",
+    "nameEl": "Πιπεριές πολύχρωμες",
+    "nameEn": "Bell peppers",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "500g",
+    "priceEur": 1.80,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_26",
+    "nameEl": "Σπανάκι φρέσκο πλυμένο",
+    "nameEn": "Washed baby spinach",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "250g",
+    "priceEur": 1.95,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_27",
+    "nameEl": "Μαρούλι & ρόκα έτοιμη",
+    "nameEn": "Lettuce & arugula salad mix",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "200g",
+    "priceEur": 1.65,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_28",
+    "nameEl": "Καρότα",
+    "nameEn": "Carrots",
+    "categoryEl": "Λαχανικά",
+    "categoryEn": "Vegetables",
+    "packageSize": "1kg",
+    "priceEur": 1.15,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_29",
+    "nameEl": "Λεμόνια",
+    "nameEn": "Lemons",
+    "categoryEl": "Φρούτα",
+    "categoryEn": "Fruits",
+    "packageSize": "1kg",
+    "priceEur": 1.70,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_30",
+    "nameEl": "Πορτοκάλια",
+    "nameEn": "Oranges",
+    "categoryEl": "Φρούτα",
+    "categoryEn": "Fruits",
+    "packageSize": "2kg",
+    "priceEur": 2.30,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_31",
+    "nameEl": "Μήλα Ζαγοράς",
+    "nameEn": "Zagora apples",
+    "categoryEl": "Φρούτα",
+    "categoryEn": "Fruits",
+    "packageSize": "1kg",
+    "priceEur": 2.10,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_32",
+    "nameEl": "Μπανάνες",
+    "nameEn": "Bananas",
+    "categoryEl": "Φρούτα",
+    "categoryEn": "Fruits",
+    "packageSize": "1kg",
+    "priceEur": 1.85,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "quick", "budget"]
+  },
+  {
+    "id": "prod_33",
+    "nameEl": "Αχλάδια",
+    "nameEn": "Pears",
+    "categoryEl": "Φρούτα",
+    "categoryEn": "Fruits",
+    "packageSize": "1kg",
+    "priceEur": 2.40,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_34",
+    "nameEl": "Σταφίδα κορινθιακή",
+    "nameEn": "Corinthian raisins",
+    "categoryEl": "Φρούτα",
+    "categoryEn": "Fruits",
+    "packageSize": "250g",
+    "priceEur": 1.90,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_35",
+    "nameEl": "Μακαρόνια Νο 6 σπαγγέτι",
+    "nameEn": "Spaghetti No. 6",
+    "categoryEl": "Ζυμαρικά & Όσπρια",
+    "categoryEn": "Pasta & Legumes",
+    "packageSize": "500g",
+    "priceEur": 1.15,
+    "dietTags": ["vegan", "vegetarian", "mediterranean", "budget", "quick"]
+  },
+  {
+    "id": "prod_36",
+    "nameEl": "Κριθαράκι μέτριο",
+    "nameEn": "Medium orzo pasta",
+    "categoryEl": "Ζυμαρικά & Όσπρια",
+    "categoryEn": "Pasta & Legumes",
+    "packageSize": "500g",
+    "priceEur": 1.25,
+    "dietTags": ["vegan", "vegetarian", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_37",
+    "nameEl": "Πέννες ριγέ",
+    "nameEn": "Penne rigate",
+    "categoryEl": "Ζυμαρικά & Όσπρια",
+    "categoryEn": "Pasta & Legumes",
+    "packageSize": "500g",
+    "priceEur": 1.20,
+    "dietTags": ["vegan", "vegetarian", "mediterranean", "budget", "quick"]
+  },
+  {
+    "id": "prod_38",
+    "nameEl": "Φακές ψιλές ελληνικές",
+    "nameEn": "Greek small lentils",
+    "categoryEl": "Ζυμαρικά & Όσπρια",
+    "categoryEn": "Pasta & Legumes",
+    "packageSize": "500g",
+    "priceEur": 1.85,
+    "dietTags": ["vegan", "vegetarian", "high_protein", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_39",
+    "nameEl": "Ρεβύθια ελληνικά",
+    "nameEn": "Greek chickpeas",
+    "categoryEl": "Ζυμαρικά & Όσπρια",
+    "categoryEn": "Pasta & Legumes",
+    "packageSize": "500g",
+    "priceEur": 2.20,
+    "dietTags": ["vegan", "vegetarian", "high_protein", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_40",
+    "nameEl": "Φασόλια μέτρια",
+    "nameEn": "White beans",
+    "categoryEl": "Ζυμαρικά & Όσπρια",
+    "categoryEn": "Pasta & Legumes",
+    "packageSize": "500g",
+    "priceEur": 2.50,
+    "dietTags": ["vegan", "vegetarian", "high_protein", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_41",
+    "nameEl": "Ρύζι καρολίνα",
+    "nameEn": "Carolina rice",
+    "categoryEl": "Ζυμαρικά & Όσπρια",
+    "categoryEn": "Pasta & Legumes",
+    "packageSize": "500g",
+    "priceEur": 1.65,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_42",
+    "nameEl": "Ρύζι νυχάκι μακρύκοκκο",
+    "nameEn": "Long-grain rice",
+    "categoryEl": "Ζυμαρικά & Όσπρια",
+    "categoryEn": "Pasta & Legumes",
+    "packageSize": "500g",
+    "priceEur": 1.75,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "quick", "budget"]
+  },
+  {
+    "id": "prod_43",
+    "nameEl": "Πλιγούρι",
+    "nameEn": "Bulgur wheat",
+    "categoryEl": "Ζυμαρικά & Όσπρια",
+    "categoryEn": "Pasta & Legumes",
+    "packageSize": "500g",
+    "priceEur": 1.60,
+    "dietTags": ["vegan", "vegetarian", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_44",
+    "nameEl": "Νιφάδες βρώμης",
+    "nameEn": "Rolled oats",
+    "categoryEl": "Ζυμαρικά & Όσπρια",
+    "categoryEn": "Pasta & Legumes",
+    "packageSize": "500g",
+    "priceEur": 1.50,
+    "dietTags": ["vegan", "vegetarian", "high_protein", "quick", "budget"]
+  },
+  {
+    "id": "prod_45",
+    "nameEl": "Ελαιόλαδο εξαιρετικό παρθένο",
+    "nameEn": "Extra virgin olive oil",
+    "categoryEl": "Παντοπωλείο & Έλαια",
+    "categoryEn": "Pantry & Olive Oil",
+    "packageSize": "1L",
+    "priceEur": 9.90,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_46",
+    "nameEl": "Τομάτα τριμμένη πασσάτα",
+    "nameEn": "Crushed tomato passata",
+    "categoryEl": "Παντοπωλείο & Έλαια",
+    "categoryEn": "Pantry & Olive Oil",
+    "packageSize": "500g",
+    "priceEur": 1.20,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick", "budget"]
+  },
+  {
+    "id": "prod_47",
+    "nameEl": "Τοματοπελτές διπλής συμπύκνωσης",
+    "nameEn": "Double-concentrated tomato paste",
+    "categoryEl": "Παντοπωλείο & Έλαια",
+    "categoryEn": "Pantry & Olive Oil",
+    "packageSize": "200g",
+    "priceEur": 1.10,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "budget"]
+  },
+  {
+    "id": "prod_48",
+    "nameEl": "Ελιές Καλαμών",
+    "nameEn": "Kalamata olives",
+    "categoryEl": "Παντοπωλείο & Έλαια",
+    "categoryEn": "Pantry & Olive Oil",
+    "packageSize": "300g",
+    "priceEur": 2.80,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_49",
+    "nameEl": "Ξίδι από κόκκινο κρασί",
+    "nameEn": "Red wine vinegar",
+    "categoryEl": "Παντοπωλείο & Έλαια",
+    "categoryEn": "Pantry & Olive Oil",
+    "packageSize": "500ml",
+    "priceEur": 1.40,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_50",
+    "nameEl": "Μέλι θυμαρίσιο ελληνικό",
+    "nameEn": "Greek thyme honey",
+    "categoryEl": "Παντοπωλείο & Έλαια",
+    "categoryEn": "Pantry & Olive Oil",
+    "packageSize": "450g",
+    "priceEur": 5.50,
+    "dietTags": ["vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_51",
+    "nameEl": "Ταχίνι ολικής άλεσης",
+    "nameEn": "Whole-grain tahini",
+    "categoryEl": "Παντοπωλείο & Έλαια",
+    "categoryEn": "Pantry & Olive Oil",
+    "packageSize": "350g",
+    "priceEur": 3.90,
+    "dietTags": ["vegan", "vegetarian", "high_protein", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_52",
+    "nameEl": "Ρίγανη αποξηραμένη ελληνική",
+    "nameEn": "Dried Greek oregano",
+    "categoryEl": "Παντοπωλείο & Έλαια",
+    "categoryEn": "Pantry & Olive Oil",
+    "packageSize": "40g",
+    "priceEur": 1.20,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean"]
+  },
+  {
+    "id": "prod_53",
+    "nameEl": "Αρακάς κατεψυγμένος",
+    "nameEn": "Frozen green peas",
+    "categoryEl": "Παντοπωλείο & Έλαια",
+    "categoryEn": "Pantry & Olive Oil",
+    "packageSize": "450g",
+    "priceEur": 1.95,
+    "dietTags": ["vegan", "vegetarian", "high_protein", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_54",
+    "nameEl": "Φασολάκια πράσινα κατεψυγμένα",
+    "nameEn": "Frozen green beans",
+    "categoryEl": "Παντοπωλείο & Έλαια",
+    "categoryEn": "Pantry & Olive Oil",
+    "packageSize": "450g",
+    "priceEur": 2.05,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_55",
+    "nameEl": "Ψωμί τοστ ολικής άλεσης",
+    "nameEn": "Whole wheat sliced bread",
+    "categoryEl": "Αρτοποιία & Πρωινό",
+    "categoryEn": "Bakery & Breakfast",
+    "packageSize": "500g",
+    "priceEur": 1.80,
+    "dietTags": ["vegan", "vegetarian", "quick", "budget"]
+  },
+  {
+    "id": "prod_56",
+    "nameEl": "Παξιμάδια κρίθινα Κρήτης",
+    "nameEn": "Cretan barley rusks (dakos)",
+    "categoryEl": "Αρτοποιία & Πρωινό",
+    "categoryEn": "Bakery & Breakfast",
+    "packageSize": "400g",
+    "priceEur": 2.35,
+    "dietTags": ["vegan", "vegetarian", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_57",
+    "nameEl": "Τορτίγιες ολικής άλεσης",
+    "nameEn": "Whole wheat wraps",
+    "categoryEl": "Αρτοποιία & Πρωινό",
+    "categoryEn": "Bakery & Breakfast",
+    "packageSize": "360g (6 τεμ.)",
+    "priceEur": 2.10,
+    "dietTags": ["vegan", "vegetarian", "quick"]
+  },
+  {
+    "id": "prod_58",
+    "nameEl": "Πίτες για σουβλάκι",
+    "nameEn": "Greek pita breads",
+    "categoryEl": "Αρτοποιία & Πρωινό",
+    "categoryEn": "Bakery & Breakfast",
+    "packageSize": "500g (6 τεμ.)",
+    "priceEur": 1.65,
+    "dietTags": ["vegan", "vegetarian", "mediterranean", "quick", "budget"]
+  },
+  {
+    "id": "prod_59",
+    "nameEl": "Καρύδια ψίχα",
+    "nameEn": "Shelled walnuts",
+    "categoryEl": "Αρτοποιία & Πρωινό",
+    "categoryEn": "Bakery & Breakfast",
+    "packageSize": "200g",
+    "priceEur": 3.20,
+    "dietTags": ["vegan", "vegetarian", "high_protein", "gluten_free", "mediterranean", "quick"]
+  },
+  {
+    "id": "prod_60",
+    "nameEl": "Καφές ελληνικός κλασικός",
+    "nameEn": "Traditional Greek coffee",
+    "categoryEl": "Αρτοποιία & Πρωινό",
+    "categoryEn": "Bakery & Breakfast",
+    "packageSize": "200g",
+    "priceEur": 3.10,
+    "dietTags": ["vegan", "vegetarian", "gluten_free", "mediterranean"]
+  }
+]

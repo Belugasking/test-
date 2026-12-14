@@ -1,0 +1,6 @@
+{
+  "name": "Kalathi",
+  "description": "Greek grocery budget and AI weekly meal planner using authentic supermarket products and package-aware leftover optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
